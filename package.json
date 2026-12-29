@@ -1,0 +1,9 @@
+{
+  "name": "wishing-tree",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node -e \"const fs=require('fs');fs.mkdirSync('dist',{recursive:true});fs.copyFileSync('glass-ornaments.html','dist/index.html');fs.copyFileSync('glass-ornaments.html','dist/glass-ornaments.html');\"",
+    "deploy": "npm run build && cf deploy ./dist"
+  }
+}
